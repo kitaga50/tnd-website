@@ -2,163 +2,417 @@
 <html lang="ja">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0">
-<title>ティーエヌディー｜管理部門構築・IPO準備支援【福岡】</title>
-<meta name="description" content="福岡を拠点に、スタートアップ・ベンチャー企業の管理部門構築・IPO準備・資金調達支援を行う個人事業「ティーエヌディー（The Northern Direction）」。経理・人事・内部統制の実務を現場レベルで伴走支援します。">
-<meta name="keywords" content="管理部門構築,IPO準備,IPO支援,経理アウトソーシング,人事評価制度,内部統制,資金調達支援,福岡,スタートアップ,ベンチャー,ティーエヌディー,TND">
-<meta name="author" content="ティーエヌディー（The Northern Direction）北方 正孝">
-<meta property="og:title" content="ティーエヌディー｜管理部門構築・IPO準備支援【福岡】">
-<meta property="og:description" content="福岡を拠点に、スタートアップ・ベンチャー企業の管理部門構築・IPO準備・資金調達支援を行う個人事業「ティーエヌディー（The Northern Direction）」。経理・人事・内部統制の実務を現場レベルで伴走支援します。">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>株式会社ティーエヌディー｜管理部門構築・IPO準備・生成AI活用支援【福岡】</title>
+<meta name="description" content="福岡の株式会社ティーエヌディー（The Northern Direction）は、スタートアップ・ベンチャー企業の管理部門構築、IPO準備、経理・人事の実務、生成AI（Claude・Gemini）を活かした業務改善まで、ハンズオンで伴走支援します。">
+<meta property="og:title" content="株式会社ティーエヌディー｜管理部門構築・IPO準備・生成AI活用支援【福岡】">
+<meta property="og:description" content="管理部門の構築からIPO準備、生成AIを活かした業務改善まで。かゆいところに手が届くハンズオンで伴走します。">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://thenorthdir.jp/index.html">
+<meta property="og:url" content="https://thenorthdir.jp/">
 <meta property="og:locale" content="ja_JP">
-<meta property="og:site_name" content="ティーエヌディー（The Northern Direction）">
-<link rel="canonical" href="https://thenorthdir.jp/index.html">
+<meta property="og:site_name" content="株式会社ティーエヌディー">
+<link rel="canonical" href="https://thenorthdir.jp/">
+<link rel="icon" href="images/brand/TND_favicon_A.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/brand/png/TND_app_icon_A.png">
+<meta name="theme-color" content="#0F4A36">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800&family=Zen+Maru+Gothic:wght@500;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "株式会社ティーエヌディー",
+  "alternateName": "The Northern Direction",
+  "url": "https://thenorthdir.jp/",
+  "logo": "https://thenorthdir.jp/images/brand/png/TND_logo_A_vertical_color.png",
+  "foundingDate": "2027-01-04",
+  "founder": { "@type": "Person", "name": "北方 正孝" },
+  "address": { "@type": "PostalAddress", "addressRegion": "福岡県", "addressLocality": "福岡市中央区", "addressCountry": "JP" },
+  "description": "スタートアップ・ベンチャー企業の管理部門構築、IPO準備、経理・人事の実務支援、生成AIを活用した業務改善"
+}
+</script>
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Outfit:wght@600;700;800&display=swap');
-:root {
-  --teal:#0abf8a; --blue:#1e6fa8; --blue-dark:#0d4f7c; --blue-mid:#2d8bbf;
-  --sky:#e6f6ff; --white:#fff; --gray-light:#f4f8fb;
-  --gray:#6b7a8d; --gray-dark:#2c3a4a; --text:#1a2b3c;
+/* ===== ホーム専用 ===== */
+.hero { position: relative; overflow: hidden; background: linear-gradient(180deg, var(--mint) 0%, var(--white) 100%); }
+.hero-main { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 56px; align-items: center; padding-top: 80px; padding-bottom: 64px; }
+.hero-ask {
+  display: inline-block; font-size: 14px; font-weight: 700; color: var(--deep);
+  background: var(--white); border: 1px solid var(--line); border-radius: 999px; padding: 6px 16px; margin-bottom: 22px;
 }
-*, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
-html, body {
-  height:auto !important;
-  min-height:0 !important;
-  overflow-x:hidden !important;
-  overflow-y:visible !important;
-  width:100%;
+.hero h1 { font-weight: 700; color: var(--deep); font-size: clamp(34px, 5vw, 56px); line-height: 1.35; letter-spacing: 0.03em; }
+.hero h1 .accent { color: var(--grow); position: relative; white-space: nowrap; }
+.hero h1 .accent::after {
+  content: ''; position: absolute; left: 0; right: 0; bottom: 0.06em; height: 0.16em;
+  background: var(--gold); opacity: 0.35; border-radius: 4px; z-index: -1;
 }
-body { font-family:'Noto Sans JP',sans-serif; color:var(--text); background:#fff; }
-img { max-width:100%; height:auto; display:block; }
-nav {
-  width:100%;
-  display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap;
-  padding:0 4%; height:auto; min-height:60px;
-  background:#fff;
-  border-bottom:1px solid rgba(30,111,168,0.12);
-  box-shadow:0 2px 12px rgba(0,0,0,0.06);
+.hero-desc { font-size: 17px; color: var(--ink-sub); margin: 24px 0 34px; max-width: 34em; }
+.hero-btns { display: flex; flex-wrap: wrap; gap: 14px; }
+
+.route-card {
+  background: var(--white); border-radius: 24px; padding: 28px;
+  box-shadow: 0 24px 60px rgba(15, 74, 54, 0.12); border: 1px solid var(--line);
 }
-.nav-logo { display:flex; align-items:center; gap:8px; text-decoration:none; padding:12px 0; }
-.nav-logo-mark {
-  width:34px; height:34px; min-width:34px;
-  background:linear-gradient(135deg,var(--blue),var(--teal));
-  border-radius:8px; display:flex; align-items:center; justify-content:center;
-  color:#fff; font-family:'Outfit',sans-serif; font-weight:800; font-size:13px;
+.route-card svg { width: 100%; height: auto; display: block; }
+.route-card figcaption { display: flex; flex-direction: column; gap: 2px; margin-top: 14px; padding-top: 14px; border-top: 1px dashed var(--line); }
+.route-card figcaption strong { color: var(--deep); font-size: 16px; }
+.route-card figcaption span { font-family: var(--font-en); font-size: 12px; font-weight: 700; letter-spacing: 0.14em; color: var(--gold); }
+
+.hero-stats { padding-bottom: 24px; }
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); margin-bottom: 8px; }
+.stat { padding: 26px 20px; text-align: center; }
+.stat + .stat { border-left: 1px solid var(--line); }
+.stat-num { font-family: var(--font-en); font-weight: 800; font-size: 44px; line-height: 1.1; color: var(--deep); }
+.stat-num small { font-family: var(--font-jp); font-size: 18px; font-weight: 700; margin-left: 2px; }
+.stat-num .plus { color: var(--gold); }
+.stat-label { font-size: 14px; color: var(--ink-sub); margin-top: 6px; }
+
+.pains { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.pain {
+  background: var(--mint-2); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 22px 20px 24px; font-size: 15px; line-height: 1.8;
 }
-.nav-logo-text { font-family:'Outfit',sans-serif; font-weight:700; font-size:16px; color:var(--blue-dark); }
-.nav-toggle { display:none; background:none; border:none; font-size:22px; color:var(--blue-dark); cursor:pointer; padding:8px; }
-.nav-links { display:flex; gap:20px; list-style:none; align-items:center; padding:8px 0; }
-.nav-links a { text-decoration:none; font-size:13px; font-weight:500; color:var(--gray-dark); padding-bottom:3px; border-bottom:2px solid transparent; }
-.nav-links a:hover, .nav-links a.active { color:var(--blue); border-bottom-color:var(--teal); }
-section { width:100%; }
-.inner { max-width:1080px; margin:0 auto; padding:0 5%; }
-.pad { padding-top:64px; padding-bottom:64px; }
-.pad-sm { padding-top:48px; padding-bottom:48px; }
-.tag { display:inline-block; font-family:'Outfit',sans-serif; font-size:11px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:var(--teal); margin-bottom:10px; }
-h1.ttl, h2.ttl { font-family:'Outfit',sans-serif; font-weight:800; line-height:1.25; color:var(--blue-dark); margin-bottom:14px; font-size:clamp(24px,5vw,40px); }
-.desc { font-size:15px; color:var(--gray); line-height:1.85; max-width:620px; }
-.btn-primary { display:inline-block; background:linear-gradient(135deg,var(--blue),var(--teal)); color:#fff; padding:13px 26px; border-radius:10px; font-size:14px; font-weight:600; text-decoration:none; box-shadow:0 4px 16px rgba(10,191,138,0.3); }
-.btn-outline { display:inline-block; border:2px solid var(--blue); color:var(--blue); padding:12px 26px; border-radius:10px; font-size:14px; font-weight:600; text-decoration:none; }
-.btns { display:flex; gap:12px; flex-wrap:wrap; }
-.grid-2 { display:grid; grid-template-columns:1fr 1fr; gap:32px; }
-.grid-3 { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
-footer { background:var(--gray-dark); color:rgba(255,255,255,0.6); text-align:center; padding:24px 5%; font-size:13px; }
-footer strong { color:#fff; }
-@media(max-width:720px){
-  .nav-toggle { display:block; }
-  .nav-links { display:none; flex-direction:column; align-items:flex-start; width:100%; gap:0; padding:0; border-top:1px solid rgba(30,111,168,0.1); }
-  .nav-links.open { display:flex; }
-  .nav-links li { width:100%; }
-  .nav-links a { display:block; padding:12px 16px; border-bottom:1px solid rgba(30,111,168,0.07); font-size:15px; }
-  .grid-2, .grid-3 { grid-template-columns:1fr !important; }
-  .desc { font-size:14px; }
-  .pad { padding-top:48px; padding-bottom:48px; }
-  .inner { padding:0 4%; }
+.pain svg { display: block; width: 28px; height: 28px; color: var(--grow); margin-bottom: 10px; }
+.pain--new { background: var(--white); border-color: var(--gold); }
+.pain--new svg { color: var(--gold); }
+.pains-note { text-align: center; margin-top: 36px; font-size: 18px; font-weight: 700; color: var(--deep); }
+.pains-note .mark { color: var(--grow); }
+
+.services { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+.service {
+  background: var(--white); border-radius: var(--radius); padding: 30px 30px 28px;
+  border: 1px solid var(--line); display: grid; grid-template-columns: 56px 1fr; gap: 20px; align-items: start;
+}
+.service-icon {
+  width: 56px; height: 56px; border-radius: 16px; background: var(--mint); color: var(--deep);
+  display: flex; align-items: center; justify-content: center;
+}
+.service-icon svg { width: 28px; height: 28px; }
+.service h3 { font-size: 19px; font-weight: 700; color: var(--deep); line-height: 1.5; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.service p { font-size: 15px; color: var(--ink-sub); margin-top: 6px; }
+.service ul { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.service li { font-size: 13px; font-weight: 700; color: var(--deep); background: var(--mint-2); border: 1px solid var(--line); border-radius: 999px; padding: 3px 12px; }
+.service--ai { border: 2px solid var(--gold); }
+.service--ai .service-icon { background: #FBF4E0; color: #8A6A12; }
+.badge-new { font-family: var(--font-en); font-size: 11px; font-weight: 800; letter-spacing: 0.12em; color: var(--white); background: var(--gold); border-radius: 999px; padding: 2px 10px; line-height: 1.6; }
+.more-link { text-align: center; margin-top: 40px; }
+
+.ai { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 64px; align-items: center; }
+.ai-points { list-style: none; margin-top: 32px; display: grid; gap: 20px; }
+.ai-points li { display: grid; grid-template-columns: 40px 1fr; gap: 16px; }
+.ai-points .num { font-family: var(--font-en); font-weight: 800; font-size: 15px; color: var(--white); background: var(--grow); width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center; }
+.ai-points h3 { font-size: 17px; font-weight: 700; color: var(--deep); line-height: 1.5; }
+.ai-points p { font-size: 15px; color: var(--ink-sub); margin-top: 4px; }
+.ai-visual { background: var(--mint); border-radius: 24px; padding: 32px; }
+.ai-visual svg { width: 100%; height: auto; display: block; }
+
+.steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; counter-reset: step; }
+.step { background: var(--white); border-radius: var(--radius); padding: 32px 28px; border: 1px solid var(--line); position: relative; }
+.step-no { font-family: var(--font-en); font-weight: 800; font-size: 40px; line-height: 1; color: var(--gold); }
+.step h3 { font-size: 19px; font-weight: 700; color: var(--deep); margin-top: 14px; }
+.step p { font-size: 15px; color: var(--ink-sub); margin-top: 8px; }
+.step:not(:last-child)::after {
+  content: ''; position: absolute; right: -18px; top: 50%; width: 12px; height: 12px;
+  border-top: 2px solid var(--grow); border-right: 2px solid var(--grow); transform: translateY(-50%) rotate(45deg);
 }
 
-.hero { background:linear-gradient(160deg,#eaf7f2,#e6f4ff); }
-.hero .inner { padding-top:60px; padding-bottom:60px; }
-.hero-badge { display:inline-flex; align-items:center; gap:7px; background:#fff; border:1px solid rgba(10,191,138,0.3); border-radius:100px; padding:5px 13px; font-size:11px; font-weight:500; color:var(--teal); margin-bottom:20px; }
-.hero-badge-dot { width:6px; height:6px; border-radius:50%; background:var(--teal); animation:pulse 2s infinite; }
-@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.5;transform:scale(1.4)}}
-.hero h1 { font-family:'Outfit',sans-serif; font-size:clamp(28px,6vw,52px); font-weight:800; line-height:1.2; color:var(--blue-dark); margin-bottom:12px; }
-.hero h1 span { color:var(--teal); }
-.hero-sub { font-size:16px; font-weight:700; color:var(--blue); margin-bottom:14px; }
-.hero-desc { font-size:14px; line-height:1.9; color:var(--gray); margin-bottom:28px; }
-.compass-card { background:#fff; border-radius:18px; padding:32px 28px; box-shadow:0 16px 48px rgba(30,111,168,0.13); position:relative; overflow:hidden; }
-.compass-card::before { content:''; position:absolute; top:0; left:0; right:0; height:4px; background:linear-gradient(90deg,var(--blue),var(--teal)); }
-.compass-icon { font-size:52px; text-align:center; margin-bottom:14px; display:block; }
-.compass-tagline { text-align:center; font-family:'Outfit',sans-serif; font-size:17px; font-weight:700; color:var(--blue-dark); margin-bottom:6px; }
-.compass-sub { text-align:center; font-size:12px; color:var(--gray); margin-bottom:20px; }
-.stat-row { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; }
-.stat-item { background:var(--gray-light); border-radius:10px; padding:12px 6px; text-align:center; }
-.stat-num { font-family:'Outfit',sans-serif; font-size:22px; font-weight:800; color:var(--blue); display:block; }
-.stat-label { font-size:10px; color:var(--gray); margin-top:2px; display:block; }
-.pain-card { background:var(--gray-light); border-radius:12px; padding:20px 18px; border-left:4px solid var(--teal); }
-.pain-card p::before { content:'💬'; display:block; font-size:20px; margin-bottom:8px; }
-.pain-card p { font-size:13px; color:var(--gray-dark); line-height:1.75; }
+.cta {
+  background: var(--deep); color: var(--white); border-radius: 28px; padding: 56px 56px;
+  display: grid; grid-template-columns: 1fr auto; gap: 32px; align-items: center; position: relative; overflow: hidden;
+}
+.cta::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 4px; background: var(--gold); }
+.cta h2 { font-size: clamp(24px, 3vw, 32px); font-weight: 700; line-height: 1.5; }
+.cta p { color: rgba(255,255,255,0.82); margin-top: 10px; font-size: 16px; }
+.cta-mark { position: absolute; right: -40px; top: -30px; width: 260px; opacity: 0.07; pointer-events: none; }
+
+@media (max-width: 1000px) {
+  .pains { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 900px) {
+  .hero-main { grid-template-columns: 1fr; gap: 40px; padding-top: 56px !important; }
+  .services, .ai { grid-template-columns: 1fr; }
+  .ai { gap: 40px; }
+  .steps { grid-template-columns: 1fr; }
+  .step:not(:last-child)::after { right: 50%; top: auto; bottom: -19px; transform: translateX(50%) rotate(135deg); }
+  .cta { grid-template-columns: 1fr; padding: 44px 32px; }
+}
+@media (max-width: 560px) {
+  .stat { padding: 18px 6px; }
+  .stat-num { font-size: 30px; }
+  .stat-num small { font-size: 14px; }
+  .stat-label { font-size: 12px; line-height: 1.5; }
+  .pains { grid-template-columns: 1fr; }
+  .service { grid-template-columns: 1fr; gap: 14px; padding: 26px 22px; }
+  .route-card { padding: 18px; }
+  .hero-desc { font-size: 16px; }
+}
 </style>
 </head>
 <body>
-<nav>
-  <a href="https://thenorthdir.jp" class="nav-logo">
-    <div class="nav-logo-mark">TND</div>
-    <span class="nav-logo-text">The Northern Direction</span>
-  </a>
-  <button class="nav-toggle" onclick="document.querySelector('.nav-links').classList.toggle('open')" aria-label="メニュー">☰</button>
-  <ul class="nav-links"><li><a href="https://thenorthdir.jp">ホーム</a></li><li><a href="https://thenorthdir.jp/tnd_concept.html">TNDとは</a></li><li><a href="https://thenorthdir.jp/tnd_services.html">支援内容</a></li><li><a href="https://thenorthdir.jp/tnd_members.html">メンバー</a></li><li><a href="https://thenorthdir.jp/tnd_contact.html">お問い合わせ</a></li></ul>
-</nav>
 
-<section class="hero">
-  <div class="inner">
-    <div class="hero-badge"><span class="hero-badge-dot"></span>スタートアップ・ベンチャー企業専門</div>
-    <h1>「管理部門、<span>誰に頼む？</span>」<br>その答えがここに。</h1>
-    <p class="hero-sub">ティーエヌディー（The Northern Direction）</p>
-    <p class="hero-desc">経理・人事・内部統制・IPO準備——成長フェーズのベンチャーが直面する管理部門のあらゆる課題に、実務経験豊富なプロフェッショナルが現場レベルで伴走します。</p>
-    <div class="btns" style="margin-bottom:40px;">
-      <a href="https://thenorthdir.jp/tnd_services.html" class="btn-primary">支援内容を見る</a>
-      <a href="https://thenorthdir.jp/tnd_contact.html" class="btn-outline">無料相談する</a>
+<header class="site-header">
+  <div class="wrap">
+    <a href="./" class="brand" aria-label="株式会社ティーエヌディー ホーム">
+      <img src="images/brand/TND_logo_A_horizontal_color_web.svg" alt="TND The Northern Direction" width="162" height="50">
+    </a>
+    <button class="nav-toggle" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="gnav">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="gnav" id="gnav" aria-label="メインメニュー">
+      <ul>
+        <li><a href="./" aria-current="page">ホーム</a></li>
+        <li><a href="tnd_concept.html">TNDとは</a></li>
+        <li><a href="tnd_services.html">支援内容</a></li>
+        <li><a href="tnd_members.html">メンバー</a></li>
+        <li><a href="tnd_company.html">会社概要</a></li>
+      </ul>
+      <a href="tnd_contact.html" class="btn btn--primary">無料相談する</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- ========== ヒーロー ========== -->
+  <section class="hero">
+    <div class="wrap hero-main">
+      <div>
+        <p class="hero-ask">「管理部門、誰に頼む？」その答えに。</p>
+        <h1>現在地から、<br><span class="accent">進むべき未来</span>へ。</h1>
+        <p class="hero-desc">経理・人事・内部統制・IPO準備、そして生成AIを活かした業務改善まで。スタートアップ・ベンチャーの管理部門に、かゆいところに手が届くハンズオンで伴走します。</p>
+        <div class="hero-btns">
+          <a href="tnd_contact.html" class="btn btn--primary">
+            無料相談する
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a href="tnd_services.html" class="btn btn--ghost">支援内容を見る</a>
+        </div>
+      </div>
+
+      <!-- 現在地 → 未来 のルート図（ロゴの「矢印」と同じ考え方） -->
+      <figure class="route-card">
+        <svg viewBox="0 0 480 320" role="img" aria-label="現在地から、課題の整理、体制づくりを経て、IPO・成長へ進むルート図">
+          <defs>
+            <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+              <path d="M32 0H0V32" fill="none" stroke="#DCE7E0" stroke-width="1"/>
+            </pattern>
+          </defs>
+          <rect x="0" y="0" width="480" height="320" rx="16" fill="#F6FAF7"/>
+          <rect x="0" y="0" width="480" height="320" rx="16" fill="url(#grid)"/>
+          <!-- ルート -->
+          <path d="M60 262 C 120 262, 130 196, 186 196 S 262 178, 290 132 S 360 70, 412 62" fill="none" stroke="#148A54" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 12"/>
+          <path d="M290 132 C 318 92, 360 70, 404 63" fill="none" stroke="#C59B27" stroke-width="5" stroke-linecap="round"/>
+          <path d="M398 48 L428 60 L404 82 Z" fill="#C59B27"/>
+          <!-- 現在地 -->
+          <circle cx="60" cy="262" r="18" fill="#C59B27" opacity="0.18"/>
+          <circle cx="60" cy="262" r="9" fill="#C59B27"/>
+          <!-- 中継点 -->
+          <circle cx="186" cy="196" r="8" fill="#FFFFFF" stroke="#148A54" stroke-width="4"/>
+          <circle cx="290" cy="132" r="8" fill="#FFFFFF" stroke="#148A54" stroke-width="4"/>
+          <!-- ラベル -->
+          <g font-family="Zen Maru Gothic, sans-serif" font-weight="700" font-size="15" fill="#0F4A36">
+            <text x="40" y="300">現在地</text>
+            <text x="146" y="228">課題の整理</text>
+            <text x="306" y="150">体制づくり</text>
+            <text x="318" y="48">IPO・成長</text>
+          </g>
+          <!-- 方位 -->
+          <g transform="translate(424 268)">
+            <circle r="24" fill="#FFFFFF" stroke="#DCE7E0" stroke-width="2"/>
+            <path d="M0 -15 L6 2 L0 -2 L-6 2 Z" fill="#0F4A36"/>
+            <path d="M0 15 L6 -2 L0 2 L-6 -2 Z" fill="#DCE7E0"/>
+            <text y="-30" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="800" font-size="12" fill="#0F4A36" dy="0">N</text>
+          </g>
+        </svg>
+        <figcaption><strong>企業の現在地を見える化し、進む方向を示す羅針盤</strong><span>THE NORTHERN DIRECTION</span></figcaption>
+      </figure>
     </div>
-    <div class="compass-card">
-      <span class="compass-icon">🧭</span>
-      <div class="compass-tagline">北の方角を示す羅針盤</div>
-      <div class="compass-sub">企業の現在地を可視化し、正しい方向へ</div>
-      <div class="stat-row">
-        <div class="stat-item"><span class="stat-num">7社+</span><span class="stat-label">IPO支援実績</span></div>
-        <div class="stat-item"><span class="stat-num">3社</span><span class="stat-label">現在支援中</span></div>
-        <div class="stat-item"><span class="stat-num">20年+</span><span class="stat-label">経理・管理経験</span></div>
+
+    <!-- 実績（数字は更新予定） -->
+    <div class="wrap hero-stats">
+      <div class="stats">
+        <div class="stat"><div class="stat-num">7<small>社</small><span class="plus">+</span></div><div class="stat-label">IPO支援実績</div></div>
+        <div class="stat"><div class="stat-num">3<small>社</small></div><div class="stat-label">現在支援中</div></div>
+        <div class="stat"><div class="stat-num">20<small>年</small><span class="plus">+</span></div><div class="stat-label">経理・管理部門の実務経験</div></div>
       </div>
     </div>
-  </div>
-</section>
-<section>
-  <div class="inner pad">
-    <div class="tag">こんなお悩みありませんか？</div>
-    <h2 class="ttl">成長企業が直面する<br>管理部門の「あるある」課題</h2>
-    <div class="grid-3" style="margin-top:32px;">
-      <div class="pain-card"><p>経理担当がいない、または突然辞めてしまった。どうすればいい？</p></div>
-      <div class="pain-card"><p>IPOを視野に入れ始めたけど、何から手をつければいいか分からない。</p></div>
-      <div class="pain-card"><p>顧問税理士や社労士に聞くほどでもない、細かい相談ができる人がいない。</p></div>
-      <div class="pain-card"><p>管理体制を整えたいが、採用が追いつかず社内リソースが足りない。</p></div>
-      <div class="pain-card"><p>監査法人から指摘が続いており、内部統制の整備が急務になっている。</p></div>
-      <div class="pain-card"><p>人事評価制度がなく、社員から不満の声が上がり始めている。</p></div>
+  </section>
+
+  <!-- ========== よくあるお悩み ========== -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head section-head--center">
+        <p class="eyebrow">Issues</p>
+        <h2 class="h2">成長企業の管理部門、<br>こんなお悩みはありませんか？</h2>
+      </div>
+      <div class="pains">
+        <div class="pain"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M17 9l4 4M21 9l-4 4"/></svg>経理担当がいない、または突然辞めてしまった。</div>
+        <div class="pain"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>IPOを視野に入れ始めたが、何から手をつければいいか分からない。</div>
+        <div class="pain"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M9.5 10a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5M12 16.5v.01"/></svg>税理士や社労士に聞くほどでもない、細かい相談ができる人がいない。</div>
+        <div class="pain"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>管理体制を整えたいが、採用が追いつかず人手が足りない。</div>
+        <div class="pain"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg>監査法人からの指摘が続き、内部統制の整備が急務になっている。</div>
+        <div class="pain"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.9z"/></svg>人事評価制度がなく、社員から不満の声が上がり始めている。</div>
+        <div class="pain pain--new"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3"/></svg>生成AIを業務に使いたいが、何から始めればいいか分からない。</div>
+        <div class="pain pain--new"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v12H4z"/><path d="M8 20h8M12 16v4M8 9h3M8 12h6"/></svg>手作業の多い経理・管理業務を、もっと効率よく回したい。</div>
+      </div>
+      <p class="pains-note">そのお悩み、<span class="mark">ひとつずつ一緒に</span>解決します。</p>
     </div>
+  </section>
+
+  <!-- ========== 支援内容 ========== -->
+  <section class="section section--mint">
+    <div class="wrap">
+      <div class="section-head section-head--center">
+        <p class="eyebrow">Services</p>
+        <h2 class="h2">TNDの支援内容</h2>
+        <p class="lead">助言だけで終わらず、実務まで踏み込むのがTNDの支援です。必要なところを、必要な分だけお手伝いします。</p>
+      </div>
+      <div class="services">
+        <article class="service">
+          <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20h18M5 20V9l7-5 7 5v11"/><path d="M9 20v-6h6v6"/></svg></div>
+          <div>
+            <h3>管理部門の構築・IPO準備</h3>
+            <p>体制づくりから規程・内部統制の整備、監査法人への対応まで、上場準備を実務レベルで一貫して支援します。</p>
+            <ul><li>IPO準備</li><li>内部統制</li><li>規程整備</li><li>監査法人対応</li></ul>
+          </div>
+        </article>
+        <article class="service">
+          <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h2M12 11h2M16 11h0M8 15h2M12 15h2M8 18h8"/></svg></div>
+          <div>
+            <h3>経理・財務</h3>
+            <p>月次・年次決算、経理業務の受託、事業計画や資金調達の資料づくりまで。経営に集中できる環境を整えます。</p>
+            <ul><li>月次・年次決算</li><li>経理業務受託</li><li>事業計画</li><li>資金調達</li></ul>
+          </div>
+        </article>
+        <article class="service">
+          <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17.5" cy="9" r="2.5"/><path d="M16 14.2c3 .1 5 2.6 5 5.8"/></svg></div>
+          <div>
+            <h3>人事・労務</h3>
+            <p>給与制度・人事評価制度の設計から、日々の労務の判断まで。社員が納得できる仕組みを一緒につくります。</p>
+            <ul><li>人事評価制度</li><li>給与制度</li><li>労務アドバイザリー</li></ul>
+          </div>
+        </article>
+        <article class="service service--ai">
+          <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/><path d="M18.5 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg></div>
+          <div>
+            <h3>生成AIによる業務改善・効率化 <span class="badge-new">NEW</span></h3>
+            <p>ClaudeやGeminiを経理・管理業務に取り入れ、業務の効率化を進めます。使い方のレクチャーまでお任せください。</p>
+            <ul><li>業務の棚卸し</li><li>AI活用の設計</li><li>使い方レクチャー</li><li>DX・クラウド化</li></ul>
+          </div>
+        </article>
+      </div>
+      <p class="more-link"><a href="tnd_services.html" class="btn btn--ghost">支援内容をくわしく見る</a></p>
+    </div>
+  </section>
+
+  <!-- ========== 生成AI ========== -->
+  <section class="section">
+    <div class="wrap ai">
+      <div>
+        <p class="eyebrow">AI × Back Office</p>
+        <h2 class="h2">生成AIを、<br>管理部門の現場の道具に。</h2>
+        <p class="lead">TNDは日々の支援でClaudeやGeminiを使いこなしています。その実践をもとに、ツールを入れて終わりではなく、社内で使い続けられるところまで伴走します。</p>
+        <ol class="ai-points">
+          <li><span class="num">01</span><div><h3>どの業務をAIに任せるかを整理</h3><p>経理・管理業務を棚卸しし、AIに任せる作業と人が判断する作業を切り分けます。</p></div></li>
+          <li><span class="num">02</span><div><h3>ClaudeとGeminiの使い方をお伝え</h3><p>実際の業務を題材に、指示の出し方や情報の取り扱いルールまで、ハンズオンでお伝えします。</p></div></li>
+          <li><span class="num">03</span><div><h3>業務の流れに組み込み、定着まで</h3><p>資料作成や集計などの繰り返し作業を効率化し、無理なく続けられる仕組みに整えます。</p></div></li>
+        </ol>
+      </div>
+      <div class="ai-visual">
+        <svg viewBox="0 0 440 400" role="img" aria-label="業務を棚卸しし、AIに任せる作業と人が判断する作業に分けて、判断に集中できる状態をつくる流れの図">
+          <g font-family="Zen Maru Gothic, sans-serif" font-weight="700">
+            <!-- 上：いまの業務 -->
+            <rect x="70" y="16" width="300" height="84" rx="16" fill="#FFFFFF" stroke="#DCE7E0" stroke-width="2"/>
+            <text x="220" y="48" text-anchor="middle" font-size="16" fill="#0F4A36">いまの業務</text>
+            <g fill="#DCE7E0"><rect x="98" y="64" width="54" height="14" rx="7"/><rect x="160" y="64" width="38" height="14" rx="7"/><rect x="206" y="64" width="62" height="14" rx="7"/><rect x="276" y="64" width="66" height="14" rx="7"/></g>
+            <!-- 分岐 -->
+            <path d="M220 100 V132 M220 132 H112 V160 M220 132 H328 V160" fill="none" stroke="#148A54" stroke-width="3" stroke-linecap="round"/>
+            <!-- 左：AI -->
+            <rect x="20" y="160" width="184" height="118" rx="16" fill="#FFFFFF" stroke="#C59B27" stroke-width="2.5"/>
+            <text x="112" y="194" text-anchor="middle" font-size="16" fill="#8A6A12">AIに任せる</text>
+            <g font-size="13" fill="#3D5248" text-anchor="middle"><text x="112" y="222">下書き・要約</text><text x="112" y="244">集計・チェック</text><text x="112" y="266">資料のたたき台</text></g>
+            <!-- 右：人 -->
+            <rect x="236" y="160" width="184" height="118" rx="16" fill="#FFFFFF" stroke="#148A54" stroke-width="2.5"/>
+            <text x="328" y="194" text-anchor="middle" font-size="16" fill="#0F4A36">人が判断する</text>
+            <g font-size="13" fill="#3D5248" text-anchor="middle"><text x="328" y="222">数字の確認</text><text x="328" y="244">方針の決定</text><text x="328" y="266">社内外との調整</text></g>
+            <!-- 合流 -->
+            <path d="M112 278 V306 H328 V278 M220 306 V330" fill="none" stroke="#148A54" stroke-width="3" stroke-linecap="round"/>
+            <path d="M210 324 L220 338 L230 324" fill="none" stroke="#148A54" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            <!-- 下：ゴール -->
+            <rect x="70" y="342" width="300" height="50" rx="25" fill="#0F4A36"/>
+            <text x="220" y="373" text-anchor="middle" font-size="16" fill="#FFFFFF">経営の判断に、時間を使える</text>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 進め方 ========== -->
+  <section class="section section--mint">
+    <div class="wrap">
+      <div class="section-head section-head--center">
+        <p class="eyebrow">How we work</p>
+        <h2 class="h2">TNDの伴走のかたち</h2>
+        <p class="lead">「北」の方角がわかれば、進む道が見えてくる。企業の現在地を見える化し、ゴールまで一緒に歩きます。</p>
+      </div>
+      <div class="steps">
+        <div class="step"><div class="step-no">01</div><h3>現在地の見える化</h3><p>財務・管理体制の現状を客観的に把握し、課題をはっきりさせます。</p></div>
+        <div class="step"><div class="step-no">02</div><h3>ロードマップの提示</h3><p>IPOや成長目標に向けて、実行できるプランを一緒に設計します。</p></div>
+        <div class="step"><div class="step-no">03</div><h3>実務まで伴走</h3><p>計画づくりで終わらず、現場での実行と定着まで支援します。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== お問い合わせ ========== -->
+  <section class="section">
+    <div class="wrap">
+      <div class="cta">
+        <img class="cta-mark" src="images/brand/TND_mark_A_white.svg" alt="" aria-hidden="true">
+        <div>
+          <h2>まずは、いまの状況を<br>お聞かせください。</h2>
+          <p>「何から相談すればいいか分からない」段階でも大丈夫です。初回のご相談は無料です。</p>
+        </div>
+        <a href="tnd_contact.html" class="btn btn--light">
+          無料相談する
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <img src="images/brand/TND_logo_A_horizontal_white_on_green_web.svg" alt="TND The Northern Direction" width="168" height="52">
+        <p>株式会社ティーエヌディー<br>福岡県福岡市中央区</p>
+      </div>
+      <nav class="footer-nav" aria-label="フッターメニュー">
+        <ul>
+          <li><a href="./">ホーム</a></li>
+          <li><a href="tnd_members.html">メンバー</a></li>
+          <li><a href="tnd_concept.html">TNDとは</a></li>
+          <li><a href="tnd_company.html">会社概要</a></li>
+          <li><a href="tnd_services.html">支援内容</a></li>
+          <li><a href="tnd_contact.html">お問い合わせ</a></li>
+        </ul>
+      </nav>
+    </div>
+    <p class="footer-bottom">&copy; 2027 株式会社ティーエヌディー</p>
   </div>
-</section>
-<footer><p>&copy; 2024 <strong>ティーエヌディー（The Northern Direction）</strong>　代表 北方 正孝　福岡</p></footer>
+</footer>
+
 <script>
-(function(){
-  function notify(){
-    var h = document.documentElement.scrollHeight || document.body.scrollHeight;
-    try { window.parent.postMessage({type:'setHeight',height:h},'*'); } catch(e){}
-    try { window.parent.postMessage({frameHeight:h},'*'); } catch(e){}
-  }
-  if(document.readyState==='loading'){
-    document.addEventListener('DOMContentLoaded',function(){ setTimeout(notify,100); setTimeout(notify,600); setTimeout(notify,1500); });
-  } else { setTimeout(notify,100); setTimeout(notify,600); setTimeout(notify,1500); }
-  window.addEventListener('resize',notify);
-  window.addEventListener('load',function(){ setTimeout(notify,200); });
+(function () {
+  var btn = document.querySelector('.nav-toggle');
+  var nav = document.getElementById('gnav');
+  if (!btn || !nav) return;
+  btn.addEventListener('click', function () {
+    var open = nav.classList.toggle('is-open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    btn.setAttribute('aria-label', open ? 'メニューを閉じる' : 'メニューを開く');
+  });
 })();
 </script>
 </body>
