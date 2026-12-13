@@ -223,3 +223,19 @@ a:hover { color: var(--deep); }
   .cta { padding: 36px 24px; }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; animation: none !important; } html { scroll-behavior: auto; } }
+
+/* ---------- AIエージェントとは？（やさしい説明） ---------- */
+.agent-what { margin-top: 28px; background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 24px; }
+.agent-what-title { font-size: 15px; font-weight: 700; color: var(--deep); margin-bottom: 14px; }
+.agent-compare { display: grid; grid-template-columns: minmax(0,1fr) 28px minmax(0,1fr); gap: 10px; align-items: stretch; }
+.agent-compare > div { border-radius: var(--radius-sm); padding: 14px 16px; font-size: 14px; line-height: 1.7; }
+.agent-compare .before { background: var(--mint-2); border: 1px solid var(--line); color: var(--ink-sub); }
+.agent-compare .after { background: #FBF4E0; border: 1px solid var(--gold); color: var(--ink); }
+.agent-compare b { display: block; font-size: 13px; color: var(--deep); margin-bottom: 2px; }
+.agent-compare .after b { color: #8A6A12; }
+.agent-compare .to { display: flex; align-items: center; justify-content: center; color: var(--grow); padding: 0; }
+.agent-compare .to svg { width: 22px; height: 22px; }
+@media (max-width: 560px) {
+  .agent-compare { grid-template-columns: 1fr; }
+  .agent-compare .to svg { transform: rotate(90deg); }
+}
